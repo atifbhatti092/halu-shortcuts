@@ -1,0 +1,12 @@
+torch>=2.1
+transformers>=4.44,<4.56   # 4.51.3 was used; newer releases failed to convert the DeBERTa-v3 tokenizer
+datasets>=2.18
+scikit-learn>=1.3
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+sentencepiece
+protobuf
+tiktoken
+tabulate
+bitsandbytes   # only for the 4-bit 7B language-model judge

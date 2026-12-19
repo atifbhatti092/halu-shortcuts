@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or data splits, please cite them as below."
+title: "halu-shortcuts: shortcut analysis of hallucination detection on HaluEval"
+type: software
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
+authors:
+  - family-names: "Sultan"
+    given-names: "Muhammad Atif"
+    affiliation: "Department of Computer Science, University of Lahore, Sargodha Campus, Pakistan"
+  - family-names: "Malik"
+    given-names: "Muhammad Usama"
+    affiliation: "Department of Computer Science, University of Lahore, Sargodha Campus, Pakistan"
+  - family-names: "Usman"
+    given-names: "Muhammad"
+    affiliation: "Independent Researcher"
+  - family-names: "Haider"
+    given-names: "Muhammad Waqas"
+    affiliation: "Department of Computer Science, University of Lahore, Sargodha Campus, Pakistan"
+  - family-names: "Itihash"
+    given-names: "Asmat"
+    affiliation: "Department of Computer Science, University of Lahore, Sargodha Campus, Pakistan"
+  - family-names: "Nawaz"
+    given-names: "Muhammad Haseeb"
+    affiliation: "Department of Computer Science, University of Lahore, Sargodha Campus, Pakistan"
+  - family-names: "Perveen"
+    given-names: "Saba"
+    affiliation: "Department of Computer Science, University of Lahore, Sargodha Campus, Pakistan"
+  - family-names: "Bibi"
+    given-names: "Saima"
+    affiliation: "Department of Computer Science, University of Lahore, Sargodha Campus, Pakistan"
+  - family-names: "Husnain"
+    given-names: "Ali"
+    affiliation: "Independent Researcher"
