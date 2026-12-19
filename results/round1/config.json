@@ -1,0 +1,28 @@
+{
+  "dataset": "pminervini/HaluEval (qa, dialogue, summarization)",
+  "split_seed": 0,
+  "train_val_test_pairs": {
+    "qa": [
+      1500,
+      150,
+      300
+    ],
+    "dialogue": [
+      1500,
+      150,
+      300
+    ],
+    "summarization": [
+      800,
+      100,
+      300
+    ]
+  },
+  "models": {
+    "small": "microsoft/deberta-v3-small",
+    "NLI-init": "cross-encoder/nli-deberta-v3-small"
+  },
+  "max_length": 384,
+  "epochs": 1,
+  "seeds": "1,2,3 (joint, hypothesis-only, augmentation); 42 (cross-domain, calibration)"
+}

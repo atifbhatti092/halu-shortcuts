@@ -1,0 +1,8 @@
+pair,qa,dialogue,summarization
+small full vs small response-only,0.797,0.907,0.845
+small +aug(r+s) vs small response-only,0.782,0.596,0.759
+small PoE vs small response-only,0.788,0.852,0.797
+nli full vs small response-only,0.811,0.811,0.753
+base full vs base response-only,0.772,0.912,0.842
+base +aug vs base response-only,0.764,0.618,0.76
+small full vs nli full,0.811,0.828,0.778

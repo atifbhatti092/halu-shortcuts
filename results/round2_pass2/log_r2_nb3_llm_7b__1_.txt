@@ -1,0 +1,12 @@
+versions: transformers 4.51.3 tokenizers 0.21.4 torch 2.14.1+cu130
+sentencepiece 0.2.3
+=== stage llm ===
+llm qa/src 130s
+llm qa/src_rand 132s
+llm qa/resp 55s
+llm dialogue/src 88s
+llm dialogue/src_rand 87s
+llm dialogue/resp 47s
+llm summarization/src 530s
+llm summarization/src_rand 523s
+llm summarization/resp 80s

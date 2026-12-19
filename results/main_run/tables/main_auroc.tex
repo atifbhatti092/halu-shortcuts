@@ -1,0 +1,19 @@
+\begin{tabular}{llll}
+\toprule
+ & QA & Dialogue & Summarization \\
+\midrule
+TF-IDF response-only LR & 0.785 & 0.859 & 0.926 \\
+Surface features LR & 0.803 & 0.734 & 0.832 \\
+Zero-shot NLI & 0.567 & 0.680 & 0.638 \\
+base | +aug (random+hard src) & 0.992 $\pm$ 0.002 & 0.849 $\pm$ 0.006 & 0.930 $\pm$ 0.008 \\
+base | full & 0.987 $\pm$ 0.001 & 0.916 $\pm$ 0.014 & 0.962 $\pm$ 0.003 \\
+base | response-only & 0.988 $\pm$ 0.004 & 0.897 $\pm$ 0.006 & 0.984 $\pm$ 0.002 \\
+nli | +aug (random+hard src) & 0.996 $\pm$ 0.000 & 0.853 $\pm$ 0.007 & 0.933 $\pm$ 0.007 \\
+nli | full & 0.997 $\pm$ 0.000 & 0.922 $\pm$ 0.006 & 0.914 $\pm$ 0.014 \\
+small | +aug (random+hard src) & 0.994 $\pm$ 0.001 & 0.800 $\pm$ 0.024 & 0.916 $\pm$ 0.015 \\
+small | +aug (random src) & 0.995 $\pm$ 0.002 & 0.855 $\pm$ 0.020 & 0.912 $\pm$ 0.007 \\
+small | full & 0.992 $\pm$ 0.002 & 0.891 $\pm$ 0.015 & 0.937 $\pm$ 0.010 \\
+small | response-only & 0.991 $\pm$ 0.000 & 0.894 $\pm$ 0.005 & 0.981 $\pm$ 0.002 \\
+small | PoE debiased & 0.991 $\pm$ 0.001 & 0.854 $\pm$ 0.014 & 0.918 $\pm$ 0.029 \\
+\bottomrule
+\end{tabular}

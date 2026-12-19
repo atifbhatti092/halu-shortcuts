@@ -1,0 +1,61 @@
+{
+ "profile": "plus",
+ "epochs": 1,
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "ntr": {
+  "qa": 2000,
+  "dialogue": 2000,
+  "summarization": 1000
+ },
+ "nte": 600,
+ "maxlen": 384,
+ "grid": [
+  [
+   "small",
+   "microsoft/deberta-v3-small",
+   [
+    "hyp",
+    "full",
+    "aug_rand",
+    "aug_hard",
+    "poe"
+   ],
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  [
+   "nli",
+   "cross-encoder/nli-deberta-v3-small",
+   [
+    "full",
+    "aug_hard"
+   ],
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  [
+   "base",
+   "microsoft/deberta-v3-base",
+   [
+    "hyp",
+    "full",
+    "aug_hard"
+   ],
+   [
+    1,
+    2
+   ]
+  ]
+ ],
+ "bootstrap": 1000
+}

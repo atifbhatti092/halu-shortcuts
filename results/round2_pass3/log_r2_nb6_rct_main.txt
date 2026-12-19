@@ -1,0 +1,7 @@
+versions: transformers 4.51.3 tokenizers 0.21.4 torch 2.14.1+cu130
+sentencepiece 0.2.3
+=== stage rct ===
+tokenizer load failed with {}: VersionError('Detected incompatible Protobuf Gencode/Runtime versions when loading sentencepiece_model.proto: gencode 7.36.1 runtime 6.33.6. Runtime version cannot be older than the linked gencode ver
+tokenizer for microsoft/deberta-v3-small loaded with {'use_fast': False}
+('ep3', 'rct', 1) n_train=20000 544s
+('ep3', 'rct', 2) n_train=20000 533s

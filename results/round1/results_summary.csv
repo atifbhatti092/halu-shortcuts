@@ -1,0 +1,25 @@
+model,domain,auroc_mean,auroc_std
+Features-only LR (length/overlap),qa,0.784,
+Features-only LR (length/overlap),dialogue,0.76,
+Features-only LR (length/overlap),summarization,0.839,
+Zero-shot NLI (small),qa,0.526,
+Zero-shot NLI (small),dialogue,0.655,
+Zero-shot NLI (small),summarization,0.631,
+TF-IDF hypothesis-only LR,qa,0.7783555555555557,
+TF-IDF hypothesis-only LR,dialogue,0.8357277777777777,
+TF-IDF hypothesis-only LR,summarization,0.9290444444444443,
+Hypothesis-only (small),qa,0.984,0.004
+Hypothesis-only (small),dialogue,0.891,0.005
+Hypothesis-only (small),summarization,0.988,0.002
+Joint full (small),qa,0.98,0.008
+Joint full (small),dialogue,0.883,0.004
+Joint full (small),summarization,0.867,0.055
+Joint full (NLI-init),qa,0.997,0.001
+Joint full (NLI-init),dialogue,0.91,0.002
+Joint full (NLI-init),summarization,0.917,0.005
++ counterfactual aug (small),qa,0.993,0.001
++ counterfactual aug (small),dialogue,0.833,0.026
++ counterfactual aug (small),summarization,0.925,0.031
++ counterfactual aug (NLI-init),qa,0.999,0.0
++ counterfactual aug (NLI-init),dialogue,0.879,0.01
++ counterfactual aug (NLI-init),summarization,0.949,0.008

@@ -1,0 +1,32 @@
+HaluBench columns: ['id', 'passage', 'question', 'answer', 'label', 'source_ds']
+HaluBench sources: {'DROP': 400, 'pubmedQA': 400, 'FinanceBench': 400, 'RAGTruth': 400, 'covidQA': 400}
+baselines...
+[1/21] small/hyp/seed1 n_train=10000 50s  elapsed 0.8 min
+[2/21] small/full/seed1 n_train=10000 148s  elapsed 3.3 min
+[3/21] small/aug_rand/seed1 n_train=15000 195s  elapsed 6.6 min
+[4/21] small/aug_hard/seed1 n_train=20000 236s  elapsed 10.5 min
+[5/21] small/poe/seed1 n_train=10000 154s  elapsed 13.1 min
+[6/21] small/hyp/seed2 n_train=10000 47s  elapsed 13.9 min
+[7/21] small/full/seed2 n_train=10000 153s  elapsed 16.4 min
+[8/21] small/aug_rand/seed2 n_train=15000 196s  elapsed 19.7 min
+[9/21] small/aug_hard/seed2 n_train=20000 236s  elapsed 23.6 min
+[10/21] small/poe/seed2 n_train=10000 151s  elapsed 26.1 min
+[11/21] small/hyp/seed3 n_train=10000 46s  elapsed 26.9 min
+[12/21] small/full/seed3 n_train=10000 151s  elapsed 29.4 min
+[13/21] small/aug_rand/seed3 n_train=15000 194s  elapsed 32.6 min
+[14/21] small/aug_hard/seed3 n_train=20000 237s  elapsed 36.6 min
+[15/21] small/poe/seed3 n_train=10000 151s  elapsed 39.1 min
+[16/21] nli/full/seed1 n_train=10000 153s  elapsed 41.7 min
+[17/21] nli/aug_hard/seed1 n_train=20000 238s  elapsed 45.7 min
+[18/21] nli/full/seed2 n_train=10000 150s  elapsed 48.2 min
+[19/21] nli/aug_hard/seed2 n_train=20000 237s  elapsed 52.1 min
+[20/21] nli/full/seed3 n_train=10000 153s  elapsed 54.7 min
+[21/21] nli/aug_hard/seed3 n_train=20000 239s  elapsed 58.6 min
+HaluBench columns: ['id', 'passage', 'question', 'answer', 'label', 'source_ds']
+HaluBench sources: {'DROP': 400, 'pubmedQA': 400, 'FinanceBench': 400, 'RAGTruth': 400, 'covidQA': 400}
+[22/27] base/hyp/seed1 n_train=10000 133s  elapsed 2.3 min
+[23/27] base/full/seed1 n_train=10000 294s  elapsed 7.2 min
+[24/27] base/aug_hard/seed1 n_train=20000 485s  elapsed 15.3 min
+[25/27] base/hyp/seed2 n_train=10000 122s  elapsed 17.4 min
+[26/27] base/full/seed2 n_train=10000 294s  elapsed 22.3 min
+[27/27] base/aug_hard/seed2 n_train=20000 485s  elapsed 30.3 min

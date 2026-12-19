@@ -1,0 +1,31 @@
+key,id,status,title_found
+li2023halueval,10.18653/v1/2023.emnlp-main.397,OK,HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models
+li2024dawn,2401.03205,OK,The Dawn After the Dark: An Empirical Study on Factuality Hallucination in Large Language Models
+hussain2026parallax,2605.17028,MISMATCH (similarity 0.58),PARALLAX: Separating Genuine Hallucination Detection from Benchmark Construction Artifacts
+lin2022truthfulqa,10.18653/v1/2022.acl-long.229,OK,TruthfulQA: Measuring How Models Mimic Human Falsehoods
+niu2024ragtruth,10.18653/v1/2024.acl-long.585,OK,RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models
+ravi2024lynx,2407.08488,OK,Lynx: An Open Source Hallucination Evaluation Model
+manakul2023selfcheckgpt,10.18653/v1/2023.emnlp-main.557,OK,SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models
+min2023factscore,10.18653/v1/2023.emnlp-main.741,OK,FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation
+laban2022summac,10.1162/tacl_a_00453,OK,<scp>SummaC</scp>: Re-Visiting NLI-based Models for Inconsistency Detection in Summarization
+maynez2020faithfulness,10.18653/v1/2020.acl-main.173,OK,On Faithfulness and Factuality in Abstractive Summarization
+dziri2022origin,10.18653/v1/2022.naacl-main.387,OK,On the Origin of Hallucinations in Conversational Models: Is it the Datasets or the Models?
+ji2023survey,10.1145/3571730,NOT FOUND (HTTP Error 429: Too Many Requests),
+poliak2018hypothesis,10.18653/v1/S18-2023,OK,Hypothesis Only Baselines in Natural Language Inference
+gururangan2018annotation,10.18653/v1/N18-2017,OK,Annotation Artifacts in Natural Language Inference Data
+mccoy2019right,10.18653/v1/P19-1334,OK,Right for the Wrong Reasons: Diagnosing Syntactic Heuristics in Natural Language Inference
+schuster2019towards,10.18653/v1/D19-1341,OK,Towards Debiasing Fact Verification Models
+thorne2018fever,10.18653/v1/N18-1074,OK,FEVER: a Large-scale Dataset for Fact Extraction and VERification
+geirhos2020shortcut,10.1038/s42256-020-00257-z,OK,Shortcut learning in deep neural networks
+kaushik2020learning,1909.12434,OK,Learning the Difference that Makes a Difference with Counterfactually-Augmented Data
+clark2019dont,10.18653/v1/D19-1418,OK,Don’t Take the Easy Way Out: Ensemble Based Methods for Avoiding Known Dataset Biases
+he2023debertav3,2111.09543,OK,DeBERTaV3: Improving DeBERTa using ELECTRA-Style Pre-Training with Gradient-Disentangled Embedding Sharing
+guo2017calibration,1706.04599,OK,On Calibration of Modern Neural Networks
+bowman2015snli,10.18653/v1/D15-1075,OK,A large annotated corpus for learning natural language inference
+williams2018mnli,10.18653/v1/N18-1101,OK,A Broad-Coverage Challenge Corpus for Sentence Understanding through Inference
+yang2018hotpotqa,10.18653/v1/D18-1259,OK,"HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering"
+moon2019opendialkg,10.18653/v1/P19-1081,OK,OpenDialKG: Explainable Conversational Reasoning with Attention-based Walks over Knowledge Graphs
+hermann2015teaching,1506.03340,OK,Teaching Machines to Read and Comprehend
+wolf2020transformers,10.18653/v1/2020.emnlp-demos.6,OK,Transformers: State-of-the-Art Natural Language Processing
+dror2018hitchhiker,10.18653/v1/P18-1128,OK,The Hitchhiker’s Guide to Testing Statistical Significance in Natural Language Processing
+bergkirkpatrick2012empirical,https://aclanthology.org/D12-1091/,SKIPPED (no doi/eprint: open url manually),

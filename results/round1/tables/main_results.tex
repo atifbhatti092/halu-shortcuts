@@ -1,0 +1,14 @@
+\begin{tabular}{llll}
+\toprule
+ & QA & Dialogue & Summarization \\
+\midrule
+Features-only LR (length/overlap) & 0.784 & 0.760 & 0.839 \\
+Zero-shot NLI (small) & 0.526 & 0.655 & 0.631 \\
+TF-IDF hypothesis-only LR & 0.778 & 0.836 & 0.929 \\
+Hypothesis-only (small) & 0.984 $\pm$ 0.004 & 0.891 $\pm$ 0.005 & 0.988 $\pm$ 0.002 \\
+Joint full (small) & 0.980 $\pm$ 0.008 & 0.883 $\pm$ 0.004 & 0.867 $\pm$ 0.055 \\
+Joint full (NLI-init) & 0.997 $\pm$ 0.001 & 0.910 $\pm$ 0.002 & 0.917 $\pm$ 0.005 \\
++ counterfactual aug (small) & 0.993 $\pm$ 0.001 & 0.833 $\pm$ 0.026 & 0.925 $\pm$ 0.031 \\
++ counterfactual aug (NLI-init) & 0.999 $\pm$ 0.000 & 0.879 $\pm$ 0.010 & 0.949 $\pm$ 0.008 \\
+\bottomrule
+\end{tabular}
