@@ -5,7 +5,7 @@ Code, data splits, predictions and statistics for a shortcut analysis of halluci
 
 *Companion code of the manuscript "Do Hallucination Detectors Verify or Pattern-Match? Response-Only Shortcuts and the Limits of Source-Counterfactual Training on HaluEval" (under review).*
 
-**Authors:** Muhammad Atif Sultan, Muhammad Usama Malik, Muhammad Usman, Muhammad Waqas Haider, Asmat Itihash, Muhammad Haseeb Nawaz, Saba Perveen, Saima Bibi, Ali Husnain.
+**Authors:** Muhammad Atif Sultan, Muhammad Usama Malik, Muhammad Usman, Muhammad Waqas Haider, Asmat Itihash, Muhammad Haseeb Nawaz, Saba Perveen, Saima Bibi,Shaheer Arif Nazeer, Ali Husnain.
 
 ## Main findings
 - A response-only encoder (source replaced by an empty string) reaches AUROC 0.991 / 0.894 / 0.981 on QA / dialogue / summarization; hallucinated responses are 40 to 47% longer.
